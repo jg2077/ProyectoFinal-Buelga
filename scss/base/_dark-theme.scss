@@ -1,0 +1,177 @@
+/* Borde blanco para Nueva linea rosa y Servicios destacados en modo oscuro */
+[data-theme="dark"] .titulo-rosa {
+  border: 2px solid #fff !important;
+}
+[data-theme="dark"] .servicios-destacados {
+  border: 2px solid #fff !important;
+}
+.dark-theme .usados p,
+[data-theme="dark"] .usados p,
+.dark-theme .luthier p,
+[data-theme="dark"] .luthier p {
+  border: 2px solid #fff !important;
+  border-radius: 0 !important;
+}
+.dark-theme .guitarras-destacados .contenedor-guitarras > div,
+[data-theme="dark"] .guitarras-destacados .contenedor-guitarras > div {
+  background-color: #333 !important;
+  border: 2px solid #fff !important;
+}
+
+.dark-theme .guitarras-destacados h3,
+[data-theme="dark"] .guitarras-destacados h3 {
+  color: #fff !important;
+}
+
+.dark-theme .bajos-destacados .contenedor-bajos > div,
+[data-theme="dark"] .bajos-destacados .contenedor-bajos > div {
+  background-color: #333 !important;
+  border: 2px solid #fff !important;
+}
+
+.dark-theme .bajos-destacados h3,
+[data-theme="dark"] .bajos-destacados h3 {
+  color: #fff !important;
+}
+/*** dark theme **/
+
+:root {
+  --dm-bg: #000000;
+  --dm-surface: #121416;
+  --dm-text: #e6e6e6;
+  --dm-muted: #9a9a9a;
+  --dm-accent: #ffffff;
+}
+
+/* Apply theme colors at root level */
+.dark-theme,
+[data-theme="dark"] {
+  background-color: var(--dm-bg);
+  color: var(--dm-text);
+}
+
+/* Carrito con líneas blancas en modo oscuro */
+.dark-theme header div .carrito,
+[data-theme="dark"] header div .carrito {
+  filter: brightness(0) invert(1);
+  padding: 2px;
+}
+
+/* Quitar subrayado de los botones del navbar del carrito */
+#carrito-count, #carrito-total-navbar, #carrito-logo-btn {
+  text-decoration: none !important;
+  }
+
+  .dark-theme #carrito-count,
+  .dark-theme #carrito-total-navbar {
+    color: white !important;
+}
+#carrito-count:focus, #carrito-total-navbar:focus, #carrito-logo-btn:focus {
+  outline: 2px solid #ff00d0;
+  box-shadow: 0 0 0 2px #ff00d033;
+}
+
+/* Total y cantidad de items en blanco en modo oscuro */
+.dark-theme #carrito-total,
+[data-theme="dark"] #carrito-total,
+.dark-theme #carrito-count,
+[data-theme="dark"] #carrito-count {
+  color: #fff !important;
+}
+
+.dark-theme nav #carrito-total,
+[data-theme="dark"] nav #carrito-total,
+.dark-theme nav #carrito-count,
+[data-theme="dark"] nav #carrito-count {
+  color: #fff !important;
+}
+
+.dark-theme .navbar-text #carrito-count,
+[data-theme="dark"] .navbar-text #carrito-count {
+  color: #fff !important;
+}
+
+/* Ensure body becomes black when dark theme is active */
+.dark-theme body,
+[data-theme="dark"] body {
+  background-color: var(--dm-bg);
+  color: var(--dm-text);
+}
+
+/* Nav bar dark theme: igual fondo al footer */
+.dark-theme .bg-body-tertiary,
+[data-theme="dark"] .bg-body-tertiary {
+  background-color: #333 !important;
+  color: #fff !important;
+}
+
+.dark-theme a,
+[data-theme="dark"] a {
+  color: var(--dm-accent);
+}
+
+.dark-theme .muted,
+[data-theme="dark"] .muted {
+  color: var(--dm-muted);
+}
+
+/* Ofertas destacadas modo oscuro */
+.dark-theme .ofertas-destacados .contenedor-ofertas > div,
+[data-theme="dark"] .ofertas-destacados .contenedor-ofertas > div {
+  background-color: #333 !important;
+  border: 2px solid #fff !important;
+}
+
+/* Borde blanco para h1 en modo oscuro */
+.dark-theme .titulo-principal, 
+[data-theme="dark"] .titulo-gb, 
+[data-theme="dark"] .titulo-custom, 
+[data-theme="dark"] .titulo-accesorios,
+[data-theme="dark"] .titulo-historia,
+[data-theme="dark"] .titulo-principal {
+  border: 2px solid #fff !important;
+}
+
+
+/* Accesorios grid: igual fondo al footer en modo oscuro */
+.dark-theme .grid-accesorios > .grid-item,
+[data-theme="dark"] .grid-accesorios > .grid-item {
+  background-color: #333 !important;
+  border: 2px solid #fff !important;
+}
+
+.dark-theme .ofertas-destacados h3,
+[data-theme="dark"] .ofertas-destacados h3 {
+  color: #fff !important;
+}
+
+/******** menu hamburguesa blanco dark theme **********/
+// Bootstrap 5 usa background-image SVG para el icono hamburguesa
+.dark-theme .navbar-toggler .navbar-toggler-icon,
+[data-theme="dark"] .navbar-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255,255,255,1)' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.dark-theme .navbar-toggler,
+[data-theme="dark"] .navbar-toggler {
+  border: 2px solid #fff !important;
+  border-radius: 0.375rem !important;
+}
+
+[data-theme="dark"] .guitarras-sub,
+[data-theme="dark"] .bajos-sub {
+  border: 2px solid #fff !important;
+}
+/* Borde blanco para ¿Cómo funciona el servicio? en modo oscuro */
+[data-theme="dark"] .como-sub {
+  border: 2px solid #fff !important;
+}
+
+[data-theme="dark"] .titutlo-contacto,
+[data-theme="dark"] .titulo-sobre-nosotros {
+  border: 2px solid #fff !important;
+}
+
+[data-theme="dark"] .texto-historia {
+  border: 2px solid #fff !important;
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./imagenes/logos/ventana.png"> <!-- logo en ventana / favicon -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--botones-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--style despues de bootstrap para pisar cambios / link sass-->
+    <link rel="stylesheet" href="./css/estilos.css">
+    <title>AMP music tu importadora de instrumentos</title>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <img src="./imagenes/logos/logo.png" alt="Logo" title="logo" class="logo">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText"
+                    aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarText">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/guitarras.html">Guitarras y Bajos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/custom.html">Custom Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/accesorios.html">Accesorios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/sobre-nosotros.html">Sobre nosotros</a>
+                        </li>
+                    </ul>
+                    <span class="navbar-text d-flex align-items-center">
+                        <!-- Selector de idioma oculto
+                        <div id="language-selector" class="me-2">
+                            <button class="btn btn-link p-0" id="lang-toggle" aria-label="Cambiar idioma">
+                                <img id="lang-flag" src="./imagenes/logos/es.png" alt="Español" width="28" height="28" style="border-radius: 50%; box-shadow: 0 0 2px #000;">
+                            </button>
+                        </div>
+                        -->
+                        <!-- Botón modo oscuro -->
+                        <button id="theme-toggle" class="btn btn-link p-0 me-2" aria-label="Toggle theme">
+                            <span id="theme-icon">
+                                <!-- Ícono de sol por defecto, se reemplaza por luna en modo oscuro -->
+                                <svg id="icon-sun-black" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sun-black"><circle cx="12" cy="12" r="5" fill="#FFD600" stroke="#000"/><g stroke="#000"><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></g></svg>
+                            </span>
+                        </button>
+                        <!-- Carrito con id y contador -->
+                        <button id="carrito-count" class="btn btn-link m-0 p-0" tabindex="0" aria-label="Cantidad de productos en el carrito" style="outline:none; background:none; color:inherit; font:inherit;">
+                            0
+                        </button>
+                        <button id="carrito-total-navbar" class="btn btn-link m-0 p-0" tabindex="0" aria-label="Total del carrito" style="outline:none; background:none; color:inherit; font:inherit;">
+                            $0
+                        </button>
+                        <button id="carrito-logo-btn" class="btn btn-link m-0 p-0" tabindex="0" aria-label="Abrir carrito" style="outline:none; background:none;">
+                            <img src="./imagenes/logos/carrito.png" alt="carrito" id="carrito-logo" class="carrito" style="cursor:pointer;">
+                        </button>
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="ofertas-destacados">
+            <h1 class="titulo-principal">AMP music tu importadora de instrumentos musicales</h1>
+            <div class="contenedor-ofertas">
+                <div>
+                    <img src="./imagenes/home/ofertas/dmustang.png" alt="Fender Mustang">
+                    <h3>Fender Mustang</h3>
+                    <button class="boton" data-id="1">Comprar $2200</button>
+                </div>
+                <div>
+                    <img src="./imagenes/home/ofertas/dtele.png" alt="Fender Telecaster">
+                    <h3>Fender Telecaster</h3>
+                    <button class="boton" data-id="2">Comprar $2500</button>
+                </div>
+                <div>
+                    <img src="./imagenes/home/ofertas/dacustica.png" alt="Fender AC-30">
+                    <h3>Fender AC-30</h3>
+                    <button class="boton" data-id="3">Comprar $2100</button>
+                </div>
+                <div>
+                    <img src="./imagenes/home/ofertas/djaguar.png" alt="Fender Jaguar">
+                    <h3>Fender Jaguar</h3>
+                    <button class="boton" data-id="4">Comprar $2700</button>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Modal Carrito -->
+        <div id="carrito-modal" class="modal-carrito" style="display:none;">
+            <div class="modal-carrito-content">
+                <span class="close-modal" id="cerrar-carrito-modal">&times;</span>
+                <h2>Carrito</h2>
+                <ul id="carrito-lista"></ul>
+                <p id="carrito-total">Total: $0</p>
+                <button id="vaciar-carrito">Finalizar compra</button>
+            </div>
+        </div>
+    <style>
+    .modal-carrito {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100vw;
+        height: 100vh;
+        overflow: auto;
+        background-color: rgba(0,0,0,0.4);
+    }
+    .modal-carrito-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 20px;
+        border: 1px solid #888;
+        width: 90%;
+        max-width: 400px;
+        border-radius: 8px;
+        position: relative;
+    }
+    /* Modo oscuro para el modal del carrito */
+    .dark-theme .modal-carrito-content,
+    [data-theme="dark"] .modal-carrito-content {
+        background-color: #222 !important;
+        color: #fff !important;
+        border: 1px solid #fff !important;
+    }
+    .dark-theme .modal-carrito-content button,
+    [data-theme="dark"] .modal-carrito-content button {
+        background-color: #444 !important;
+        color: #fff !important;
+        border: 1px solid #fff !important;
+    }
+    .dark-theme .close-modal,
+    [data-theme="dark"] .close-modal {
+        color: #fff !important;
+    }
+    .close-modal {
+        color: #aaa;
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        font-size: 28px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+    .close-modal:hover { color: #000; }
+    .modal-carrito-content ul { list-style: none; padding: 0; }
+    .modal-carrito-content li { margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+    .modal-carrito-content button { margin-left: 10px; }
+    </style>
+
+        <section>
+            <h2 class="titulo-rosa"> Nueva linea Rosa</h2>
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                </div>
+                <div class="carousel-inner pink-background"> <!--carusel fondo rosa-->
+                    <div class="carousel-item active">
+                        <img src="./imagenes/home/rosa/rosa-1.png" class="d-block w-100" alt="Fender-Stratocaster">
+                        <div class="carousel-caption -md-block"> <!--<div class="carousel-caption d-none d-md-block">-->
+                            <h5>Fender Stratocaster</h5>
+                            <p>Nuevo modelo de la linea rosa</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./imagenes/home/rosa/rosa-2.png" class="d-block w-100" alt="Fender-Telecaster">
+                        <div class="carousel-caption d-md-block">
+                            <h5>Fender Telecaster</h5>
+                            <p>Nuevo modelo de la linea rosa</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="./imagenes/home/rosa/rosa-3.png" class="d-block w-100" alt="Fender-Jazzmaster">
+                        <div class="carousel-caption d-md-block">
+                            <h5>Fender Jazzmaster</h5>
+                            <p>Nuevo modelo de la linea rosa</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </section>
+
+        <section class="usados-luthier-padre">
+            <h3 class="servicios-destacados">Servicios destacados</h3>
+            <div class="usados-luthier-container">
+                <div class="usados">
+                    <p class="usados-p">Usados</p>
+                    <img class="usados-item" src="./imagenes/home/usados.png" alt="Fender-usados" loading="lazy">
+                </div>
+                <div class="luthier">
+                    <p class="luthier-p">Lutheria</p>
+                    <img class="luthier-item" src="./imagenes/home/luthier.png" alt="lutheria" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="novedades-section">
+            <div class="novedades-padre">
+                <div>
+                    <h1 class="novedades_titulo">Producto destacado</h1>
+                    <img class="novedades-img" src="./imagenes/home/starcaster.png" alt="Fender Starcaster"
+                        loading="lazy">
+                    <h3>Fender Starcaster</h3>
+                    <button class="boton" data-id="5">Comprar $2500</button>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="pie">
+        <div class="footer-left">
+            <p>© 2025</p>
+        </div>
+        <div class="footer-text">
+            <p>Amp music</p>
+        </div>
+        <div class="redes-sociales-container">
+            <a href="Facebook-AMP-music"><i class="bi bi-facebook"></i></a>
+            <a href="Whatsapp-AMP-music"><i class="bi bi-whatsapp"></i></a>
+            <a href="Instagram-AMP-music"><i class="bi bi-instagram"></i></a>
+            <a href="Twitter-AMP-music"><i class="bi bi-twitter-x"></i></a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!-- Contenedor para mensajes temporales -->
+    <div id="mensaje-temporal" style="display:none;position:fixed;top:20px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:12px 24px;border-radius:8px;z-index:9999;font-size:1.1rem;box-shadow:0 2px 8px rgba(0,0,0,0.2);"></div>
+    <!-- Script del carrito -->
+    <script src="main.js"></script>
+</body>
+
+</html>
