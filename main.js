@@ -106,59 +106,6 @@ const rutaJSON = window.location.pathname.includes('/pages/')
   ? '../productos.json'
   : './productos.json';
 
-
-
-// --- ASINCRONISMO: Cargar productos usando async/await (VERSIÓN ANTERIOR, AHORA COMENTADA) ---
-/*
-async function cargarProductos() {
-  try {
-    // Esperamos la respuesta del fetch
-    const res = await fetch(rutaJSON);
-    let data;
-    try {
-      // Convertimos la respuesta a JSON, puede lanzar error si el formato es inválido
-      data = await res.json();
-    } catch (jsonError) {
-      // Error de formato en el JSON de productos
-      mostrarMensajeTemporal('Error de formato en productos.json', 3500);
-      throw jsonError;
-    }
-
-    // Unimos todas las categorías en un solo array para facilitar la búsqueda
-    const productos = [
-      ...data["ofertas-destacados"] || [],
-      ...data.guitarras || [],
-      ...data.bajos || [],
-      ...data.accesorios || [],
-    ];
-
-    // Seleccionamos todos los botones de compra
-    const botones = document.querySelectorAll('.boton');
-
-    botones.forEach(boton => {
-      const id = parseInt(boton.dataset.id, 10);
-      // Buscamos el producto correspondiente por id
-      const producto = productos.find(p => p.id === id);
-
-      if (producto) {
-        // Mostramos el precio en el botón
-        boton.textContent = `Comprar $${producto.precio}`;
-
-        // Evento click para agregar al carrito
-        boton.addEventListener('click', () => agregarAlCarrito(producto));
-      }
-    });
-
-    // Al cargar la página, actualizamos el carrito en pantalla
-    actualizarCarrito();
-  } catch (error) {
-    // Si ocurre un error, lo mostramos en consola y avisamos al usuario
-    console.error('Error cargando productos:', error);
-    mostrarMensajeTemporal('No se pudieron cargar los productos.', 3500);
-  }
-}
-*/
-
 // --- ASINCRONISMO: Cargar productos usando promesas (then/catch) ---
 // MODIFICACIÓN: Ahora se usa la sintaxis de promesas explícitas (then/catch) en vez de async/await.
 function cargarProductos() {
